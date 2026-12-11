@@ -156,7 +156,7 @@ The dashboard explicitly isolates observations that contradict simple linear ass
 ├── data/
 │   ├── student_placement.csv           # Original authentic institutional dataset
 │   ├── cleaned_student_placement.csv   # Normalized & enriched dataset
-│   └── README.md                       # Complete provenance, schema & audit audit
+│   └── README.md                       # Complete provenance, schema & audit trail
 │
 ├── src/
 │   ├── __init__.py            # Package initializer
